@@ -12,7 +12,7 @@ fw = Path("firmware.bin")
 data = fw.read_bytes()
 
 size = len(data)
-crc32 = f"{zlib.crc32(data) & 0xFFFFFFFF:08X}"
+crc32 = zlib.crc32(data) & 0xFFFFFFFF
 sha256 = hashlib.sha256(data).hexdigest()
 
 manifest = {
