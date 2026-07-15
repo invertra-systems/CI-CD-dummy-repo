@@ -1,0 +1,7 @@
+{
+  "version": "v0.0.0",
+  "firmware_url": "https://github.com/invertra-systems/CI-CD-Dummy_Repo/releases/download/latest/firmware.bin",
+  "size": 219728,
+  "crc32": "89D3815F",
+  "checksum": "23d5224000fc9e2153f9780241e1a5aadfc37be97b0b3ddb4128502a5eb2c0f5"
+}
