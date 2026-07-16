@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 VERSION = "v0.0.0"
-REPO = "invertra-systems/CI-CD-Dummy_Repo"
+REPO = "invertra-systems/CI-CD-dummy-repo"
 
 fw = Path("firmware.bin")
 
