@@ -17,7 +17,7 @@ sha256 = hashlib.sha256(data).hexdigest()
 
 manifest = {
     "version": VERSION,
-    "firmware_url": f"https://github.com/{REPO}/releases/download/latest/firmware.bin",
+    "firmware_url": f"https://github.com/{REPO}/releases/latest/download/firmware.bin",
     "size": size,
     "crc32": crc32,
     "checksum": sha256
