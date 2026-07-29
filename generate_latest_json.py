@@ -4,7 +4,7 @@ import zlib
 import sys
 from pathlib import Path
 
-VERSION = "v0.0.1"
+VERSION = "v0.0.2"
 REPO = "invertra-systems/CI-CD-dummy-repo"
 
 fw = Path("firmware.bin")
